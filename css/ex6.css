@@ -4,17 +4,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
 
 :root{
-    --white:rgba(255, 255, 255, 1);
+    --white:rgb(255, 255, 255);
     --white_alpha:rgba(255, 255, 255, 0.3);
-    --themecolor:rgba(254, 250, 224, 1);
+    --themecolor:rgb(199, 234, 194);
     
-    --textcolor:rgba(188, 108, 37, 1);
-    --textcolor_l:rgba(188, 108, 37, .3);
+    --textcolor:rgb(37, 188, 47);
+    --textcolor_l:rgba(37, 188, 90, 0.3);
     --textcolor_d:rgb(34, 60, 28);
-    --textcolor_h:rgba(240, 180, 40, 1);
+    --textcolor_h:rgb(80, 240, 40);
     --textshadow:rgba(60, 42, 28, 0.5);
 
-    --swiper-theme-color:rgba(188, 108, 37, 1);
+    --swiper-theme-color:rgb(37, 188, 60);
 }
 
 body{
